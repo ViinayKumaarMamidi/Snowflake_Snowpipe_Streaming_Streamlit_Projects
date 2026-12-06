@@ -1,0 +1,19 @@
+# Private/public RSA keys (Project_1/keys/, Project_2/rsa_key.*)
+keys/
+*.p8
+*.pem
+*.pub
+rsa_tmp.pem
+
+# SDK connection profiles (Project_1's contains the private key inline)
+profile.json
+
+# Python virtual environments and caches
+.venv/
+ssv2_venv/
+__pycache__/
+*.pyc
+
+# Environment / secret files
+.env
+*.env
